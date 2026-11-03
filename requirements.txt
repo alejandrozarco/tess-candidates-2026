@@ -26,3 +26,6 @@ pandas==2.3.3             # scripts/toi2638/pixels_toi2638.py
 # scripts/toi421/ (section 6.12): download, fit, planet_b, ffi, predict, make_tables and cheops/, jwst/ with Python 3.9.6: numpy==1.26.4,
 # scipy==1.13.1, astropy==6.0.1, batman-package==2.5.1, emcee==3.1.6, h5py==3.14.0, exotic-ld==3.2.0 (cheops/: also pandas==2.3.3, dace-query==3.0.2);
 # nbody_toi421.py with Python 3.12.11: rebound==4.6.0, numpy==2.4.4; figures with matplotlib==3.11.2
+# scripts/chord_fits/ (sections 6.13-6.15): fit_sectors, make_tables, check_predictions and make_figures_chord with
+# Python 3.11.15: numpy==1.26.4, scipy==1.13.1, astropy==7.2.3, batman-package==2.5.1, pandas==3.0.6, matplotlib==3.11.2; the recorded
+# predictions (data/predictions_{104024556,464328419,337079474}.json) were written with Python 3.9.6, astropy 6.0.1, tess-point 0.9.5

@@ -1,0 +1,137 @@
+{
+ "meta": "EPIC 202092782.01 (TIC 337079474): DRAFT falsifiable predictions written 2026-11-03T09:24:15Z (system clock, UTC) by vet_2026_11_03/code/predictions.py before any data of the listed sectors exist. Laws: weighted linear fits of the independent per-sector fits (code/v2_fit.py) in decimal year, errors scaled by sqrt(chi2/dof) when > 1; *_const = weighted mean of the same values (constant alternative). Future TESS sectors on silicon (tess-point 0.9.5): none through S134.",
+ "laws": {
+  "T14sb_min": {
+   "source": "tspoc/native/sb",
+   "x0": 2022.259612950637,
+   "a": 182.5296430907701,
+   "ea": 1.4709526162487243,
+   "slope": 3.698350420004324,
+   "eslope": 1.1549662159527792,
+   "chi2_lin": 3.5237831041131726,
+   "dof": 5,
+   "err_scale": 1.0,
+   "const": 182.5296430907709,
+   "econst": 2.2289835622759213,
+   "chi2_const": 13.77741105137826,
+   "n": 7,
+   "years": [
+    2018.9917694035762,
+    2021.0016007563092,
+    2021.7324485209394,
+    2021.8055332974034,
+    2021.8786180738657,
+    2023.8153646501364,
+    2023.8701782324833
+   ]
+  },
+  "b": {
+   "source": "tspoc/native/kb",
+   "x0": 2022.5164214514639,
+   "a": 0.8978913129739425,
+   "ea": 0.004245142930776706,
+   "slope": -0.007998585677195729,
+   "eslope": 0.003733172801485226,
+   "chi2_lin": 2.909759632164076,
+   "dof": 5,
+   "err_scale": 1.0,
+   "const": 0.8978913129739409,
+   "econst": 0.0047463304296079065,
+   "chi2_const": 7.500367705677111,
+   "n": 7,
+   "years": [
+    2018.9917694035762,
+    2021.0016007563092,
+    2021.7324485209394,
+    2021.8055332974034,
+    2021.8786180738657,
+    2023.8153646501364,
+    2023.8701782324833
+   ]
+  },
+  "T14sb_spoc2min_min": {
+   "source": "spoc/native/sb",
+   "x0": 2022.568839493063,
+   "a": 185.50380513401538,
+   "ea": 1.531399348310771,
+   "slope": 1.8608284887416104,
+   "eslope": 1.5584382894574902,
+   "chi2_lin": 2.042970908084177,
+   "dof": 3,
+   "err_scale": 1.0,
+   "const": 185.50380513401538,
+   "econst": 1.531399348310771,
+   "chi2_const": 3.468688383540667,
+   "n": 5,
+   "years": [
+    2021.7324485209394,
+    2021.8055332974034,
+    2021.8786180738657,
+    2023.8153646501364,
+    2023.8701782324833
+   ]
+  }
+ },
+ "ephemeris": null,
+ "future_sectors": [],
+ "observed_sectors": [
+  6,
+  33,
+  43,
+  44,
+  45,
+  71,
+  72,
+  1751
+ ],
+ "rows": [
+  {
+   "sector": null,
+   "year": 2027.5,
+   "T14sb_min": 201.91043,
+   "e_T14sb_min": 6.22865,
+   "T14sb_min_const": 182.52964,
+   "e_T14sb_min_const": 2.22898,
+   "b": 0.85803,
+   "e_b": 0.01908,
+   "b_const": 0.89789,
+   "e_b_const": 0.00475,
+   "T14sb_spoc2min_min": 194.67985,
+   "e_T14sb_spoc2min_min": 7.83601,
+   "T14sb_spoc2min_min_const": 185.50381,
+   "e_T14sb_spoc2min_min_const": 1.5314
+  },
+  {
+   "sector": null,
+   "year": 2028.0,
+   "T14sb_min": 203.75961,
+   "e_T14sb_min": 6.79117,
+   "T14sb_min_const": 182.52964,
+   "e_T14sb_min_const": 2.22898,
+   "b": 0.85403,
+   "e_b": 0.02091,
+   "b_const": 0.89789,
+   "e_b_const": 0.00475,
+   "T14sb_spoc2min_min": 195.61026,
+   "e_T14sb_spoc2min_min": 8.60155,
+   "T14sb_spoc2min_min_const": 185.50381,
+   "e_T14sb_spoc2min_min_const": 1.5314
+  },
+  {
+   "sector": null,
+   "year": 2029.0,
+   "T14sb_min": 207.45796,
+   "e_T14sb_min": 7.92267,
+   "T14sb_min_const": 182.52964,
+   "e_T14sb_min_const": 2.22898,
+   "b": 0.84603,
+   "e_b": 0.02457,
+   "b_const": 0.89789,
+   "e_b_const": 0.00475,
+   "T14sb_spoc2min_min": 197.47109,
+   "e_T14sb_spoc2min_min": 10.13889,
+   "T14sb_spoc2min_min_const": 185.50381,
+   "e_T14sb_spoc2min_min_const": 1.5314
+  }
+ ]
+}

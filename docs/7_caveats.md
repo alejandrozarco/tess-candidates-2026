@@ -164,6 +164,28 @@
   trend and a constant; the CHEOPS and JWST values of b at a fixed template cross bands and depend on that template. The
   implied mutual inclination lies at the $`-1\sigma`$ edge of the Rossiter-McLaughlin value of Bourrier et al. (2025). The
   N-body rates are orders of magnitude for the published masses. There is no independent check.
+- WASP-167 b (section [6.13](6.13_WASP-167b.md)): the chord change is significant only for fits that hold the shape of
+  ingress and egress to a template (local 7.2-8.6 $`\sigma`$); a trapezoid gives 2.6 $`\sigma`$ and a fit with
+  $`a/R_\star`$ free 2.1 $`\sigma`$. Sector 10 (2019) carries about 45 % of the information on the slope and the two 2026
+  sectors are 26 days apart. The planet is among the 271 planets of the screen of section 6.11; after that selection about
+  6.3-7.9 $`\sigma`$ remains for Gaussian tails and about 2.0-2.5 $`\sigma`$ with the heavier tail measured in the
+  screen, assuming the follow-up statistic has the tail shape of the screen statistic. The host star pulsates (0.3-0.9
+  mmag); removing 12 sinusoids per sector does not change the slope. The ground-based epochs (2007, 2015), the shape
+  tests and the independent-code comparison come from the vetting record; the precession estimate is an order of
+  magnitude with an assumed stellar inclination. VizieR could not be checked.
+- TOI-2954.01 (section [6.14](6.14_TOI-2954.md)): the depth change was reported publicly before this record by S. Price
+  (2026-10-27). The QLP depth slope depends on leaving out the QLP depth of sector 99 (with it: $`+0.28 \pm 0.56`$ ppt
+  yr$`^{-1}`$); the SPOC slope rests on four sectors with $`\chi^2 = 6.0`$ for 2 degrees of freedom; the products differ in
+  depth level by 5-12 %. The selection-corrected values use the screen's tail as a proxy for a different statistic; the
+  selecting watch's own null set bounds the significance at about 2.25 $`\sigma`$. The public TFOP light curves on ExoFOP
+  are not used. The pixel-level and dilution checks come from the vetting record.
+- EPIC 202092782.01 (section [6.15](6.15_EPIC202092782.md)): the duration change rests on the K2 value of the vetting
+  record (its error is 4-5 times smaller than that of Kruse et al. 2019; with their value the local K2-plus-TESS
+  significance is 6.5 instead of 16.6 $`\sigma`$) and on the 30-min sector 6; without sector 6 the TESS slope is 2.1 $`\sigma`$, the SPOC 120-s data alone give
+  1.2 $`\sigma`$ and QLP 1.4 $`\sigma`$; each sector has one or two eclipses; the template for a grazing eclipse is not
+  constrained per sector. The selection-corrected values use the screen's tail as a proxy; the selecting comparison's own
+  injection set bounds the significance at about 3.1 $`\sigma`$. The Gaia multiplicity values, pixel checks and the
+  third-body estimate come from the vetting record. VizieR could not be checked on 2026-11-03.
 - Eclipsing binaries of section [6.3](6.3_eclipsing_binaries.md): no spectroscopy; the periods come from TESS full-frame images, with QLP eclipse
   times in sectors 99-104 (timing notice above); TIC 13957664 and TIC 342194997 rest on one eclipse each and their
   periods on the Gaia orbits, TIC 304936165 on two eclipses, and the period of CPD-62 2890 is not determined; the

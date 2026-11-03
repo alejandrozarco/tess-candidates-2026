@@ -131,6 +131,28 @@ the rate in $`b`$ depends on the adopted $`a/R_\star`$; the public CHEOPS transi
 mutual inclination (about 10 deg) lies at the $`-1\sigma`$ edge of the published Rossiter-McLaughlin value. Recorded
 predictions for TESS sectors 109-110 and for 2027-2028, with kill criteria, are in section [6.12](6.12_TOI-421.md).
 
+WASP-167 b (TIC 104024556) is a hot Jupiter on a retrograde 2.02-d orbit around a rapidly rotating F1V star. In five
+TESS SPOC sectors (2019-2026) its impact parameter at a fixed transit template decreases from 0.761 to 0.733,
+$`\mathrm{d}b/\mathrm{d}t = -0.0039 \pm 0.0005`$ yr$`^{-1}`$, and its template duration increases by
+$`+0.80 \pm 0.10`$ min yr$`^{-1}`$; a trapezoid gives $`+0.54 \pm 0.21`$ min yr$`^{-1}`$ (2.6 $`\sigma`$) and a fit with
+$`a/R_\star`$ free 2.1 $`\sigma`$, so the significance depends on the template. The planet is among the 271 planets of
+the screen of section 6.11; after that selection about 6.3-7.9 $`\sigma`$ remains for Gaussian tails and about
+2.0-2.5 $`\sigma`$ with the screen's heavier tail. A nodal precession driven by the oblateness of the star would give a
+change of this size for the assumed Love number and stellar inclination. No TESS sector through 134 covers the star; recorded predictions for 2027-2029 with kill criteria
+are in section [6.13](6.13_WASP-167b.md).
+
+TOI-2954.01 (TIC 464328419) is a V-shaped, grazing eclipse ($`P = 4.84`$ d) on a hot, rapidly rotating star, treated
+here as an eclipsing binary (ExoFOP disposition: PC). Its depth increases within the QLP and SPOC series: QLP 22.2 to 33.0 ppt (2019-2025,
+$`+1.81 \pm 0.16`$ ppt yr$`^{-1}`$ without QLP sector 99, which disagrees with SPOC), SPOC 31.3 to 37.2 ppt (2023-2026,
+$`+1.73 \pm 0.40`$ ppt yr$`^{-1}`$), and its duration increases by about 2.5-3.1 min yr$`^{-1}`$ (2.3-3.2 $`\sigma`$). The
+depth change was reported publicly before this record by S. Price (KESTREL checks, 2026-10-27). Recorded predictions for
+TESS sectors 111-113 with kill criteria are in section [6.14](6.14_TOI-2954.md).
+
+EPIC 202092782.01 (TIC 337079474) is a grazing eclipsing binary ($`P = 13.347`$ d), possibly in a triple system. Its duration on a
+fixed template increases from 155.3 min (K2, 2014) to 181-193 min (TESS, 2021-2023); the TESS-SPOC data alone give
+$`+3.7 \pm 1.2`$ min yr$`^{-1}`$ (3.2 $`\sigma`$; 2.1 $`\sigma`$ without the 30-min sector 6) and the SPOC 120-s data
+1.2 $`\sigma`$. Recorded predictions for 2027-2029 are in section [6.15](6.15_EPIC202092782.md).
+
 Nine eclipsing binaries without a previous eclipse report in the catalogues checked (section [6.3](6.3_eclipsing_binaries.md)): TIC 13957664, a
 single 2.0 % eclipse at the conjunction predicted by its Gaia DR3 astrometric+spectroscopic orbit ($`P = 245.66`$ d,
 $`i = 91.1 \pm 0.8`$ deg); TIC 304936165, an eccentric 61.7-d Gaia SB1 with one eclipse per orbit near periastron;

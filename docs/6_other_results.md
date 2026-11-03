@@ -22,3 +22,6 @@ Subsections:
 - [6.10 TOI-1117 c: transit-like signal at the period and phase of a radial-velocity planet](6.10_TOI-1117c.md)
 - [6.11 LHS 475 b: candidate decrease of the transit duration, 2019-2026](6.11_LHS475b.md)
 - [6.12 TOI-421 c and b: candidate change of the transit chords, 2018-2026](6.12_TOI-421.md)
+- [6.13 WASP-167 b: candidate change of the transit chord, 2019-2026](6.13_WASP-167b.md)
+- [6.14 TOI-2954.01: eclipse depth increasing, 2019-2026](6.14_TOI-2954.md)
+- [6.15 EPIC 202092782.01: candidate increase of the eclipse duration, 2014-2023](6.15_EPIC202092782.md)

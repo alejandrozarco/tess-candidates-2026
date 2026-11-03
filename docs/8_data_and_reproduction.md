@@ -369,6 +369,15 @@ record; the CHEOPS and JWST Markov-chain fits were run on 2026-10-28 with the sa
 screen of 271 planets that selected TOI-421 c and the catalogue and literature checks of section
 [6.12.10](6.12_TOI-421.md#61210-catalogue-and-literature-checks) have no script here.
 
+For WASP-167 b, TOI-2954.01 and EPIC 202092782.01 (sections [6.13](6.13_WASP-167b.md)-[6.15](6.15_EPIC202092782.md)), run
+`bash scripts/chord_fits/run_all.sh --download` from the repository root; the single commands are listed in sections
+[6.13.10](6.13_WASP-167b.md#61310-reproduction), [6.14.10](6.14_TOI-2954.md#61410-reproduction) and
+[6.15.9](6.15_EPIC202092782.md#6159-reproduction). Inputs: SPOC 120-s, TESS-SPOC and QLP light curves from MAST (retrieved
+2026-11-02; sha256 in `data/lightcurves_chord_fits.sha256`). For this record the fits were run from the light curves of the vetting analysis and are
+identical to its outputs; the recorded predictions were written by the vetting code and are checked, not rewritten, by
+`check_predictions.py`. The K2 duration of EPIC 202092782.01, the ground-based epochs of WASP-167 b, the pixel-level and
+Gaia checks, the screens that selected the three objects and the catalogue and literature checks have no script here.
+
 Correction of 2026-10-22 (exposure sampling; no conclusion changed). batman's `supersample_factor` places the
 sub-exposures from one end of the exposure to the other, which smooths the model more than the exposure does (by
 factors of 1.07-1.73 in rms for 15 to 2 sub-exposures). The transit models of `fit_transits.py`, `make_tables.py`,

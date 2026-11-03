@@ -66,4 +66,4 @@
 - Carleo, I., et al. 2020, AJ 160, 114 (TOI-421); Krenn, A. F., et al. 2024, A&A 686, A301 (TOI-421, CHEOPS); Davenport, B.,
   et al. 2025, ApJL 984, L44 (TOI-421 b, JWST); Bourrier, V., et al. 2025, A&A 701, A190 (TOI-421, ESPRESSO).
 
-References of sections 6.6-6.12 are listed at the end of those sections.
+References of sections 6.6-6.15 are listed at the end of those sections.
