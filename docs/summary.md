@@ -111,7 +111,8 @@ with JWST, shows a candidate decrease of its transit duration in ten TESS sector
 to $`35.4 \pm 0.9`$ min in 2025-2026, with the transit shape fixed to the published fit. At $`a/R_\star = 15.77`$ the impact
 parameter rises at $`+0.0156 \pm 0.0043`$ yr$`^{-1}`$ with per-sector errors calibrated by injection-recovery (local
 3.7 $`\sigma`$; 3.0-4.4 $`\sigma`$ for other calibrations; $`+0.0185 \pm 0.0045`$ yr$`^{-1}`$ with the fit errors). The planet
-was selected from a screen of 271 known planets, which leaves about 2-3 $`\sigma`$; the rate in $`b`$ depends on the adopted
+was selected from a screen of 271 known planets, which leaves about 2-3 $`\sigma`$ for Gaussian tails and about 0.4-0.9 $`\sigma`$ with the screen's
+heavier tail; the rate in $`b`$ depends on the adopted
 $`a/R_\star`$; the change appears in SPOC, QLP and own photometry, which share the same photons. An own refit of the two
 public JWST transits of 2022 gives $`T_{14} = 39.85 \pm 0.10`$ (stat) $`\pm 0.2`$ (sys) min, the value of the TESS trend at that
 epoch, 3.1 $`\sigma`$ from a constant at the 2019-2021 value, but consistent with a constant near the TESS mean, so it does not
@@ -124,7 +125,8 @@ $`0.729 \pm 0.005`$ (2025-2026), $`\mathrm{d}b/\mathrm{d}t = -0.0051 \pm 0.0010`
 its trapezoid transit duration increases from $`158.4 \pm 1.9`$ to $`169.6 \pm 2.0`$ min (4.1 $`\sigma`$, independent of the
 template). In the same data the impact parameter of b rises from $`0.935 \pm 0.007`$ to $`0.979 \pm 0.005`$ and its depth
 within 30 min of mid-transit falls from $`547 \pm 47`$ to $`320 \pm 54`$ ppm. The data are effectively two epochs; without
-sector 98 the slope of c is 2.8 $`\sigma`$; c was selected from a screen of 271 planets, which leaves about 3.1 $`\sigma`$;
+sector 98 the slope of c is 2.8 $`\sigma`$; c was selected from a screen of 271 planets, which leaves about 3.1 $`\sigma`$ for Gaussian tails and about
+0.8-1.0 $`\sigma`$ with the screen's heavier tail;
 the rate in $`b`$ depends on the adopted $`a/R_\star`$; the public CHEOPS transits of 2022 do not discriminate; and the implied
 mutual inclination (about 10 deg) lies at the $`-1\sigma`$ edge of the published Rossiter-McLaughlin value. Recorded
 predictions for TESS sectors 109-110 and for 2027-2028, with kill criteria, are in section [6.12](6.12_TOI-421.md).

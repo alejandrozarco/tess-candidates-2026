@@ -145,8 +145,8 @@
   full-frame-image photometry share the same photons, so their agreement tests the extraction, not the statistics. The
   per-transit S/N is about 4, the per-sector likelihood in $`b`$ is non-Gaussian, and the fit errors are about 1.32 times too
   small (injection-recovery); the adopted 3.7 $`\sigma`$ uses the calibrated errors and is local: the planet was selected from
-  a screen of 271 planets, which leaves about 2-3 $`\sigma`$ for independent trials with Gaussian tails, and the screen
-  statistic has heavier tails. Sectors 101 ($`b = 0.763`$, camera 4) and 102 ($`b = 0.884`$) differ by 2.3-3.6 $`\sigma`$, and
+  a screen of 271 planets, which leaves about 2-3 $`\sigma`$ for independent trials with Gaussian tails; with the heavier
+  tail measured in the screen it leaves about 0.4-0.9 $`\sigma`$. Sectors 101 ($`b = 0.763`$, camera 4) and 102 ($`b = 0.884`$) differ by 2.3-3.6 $`\sigma`$, and
   sector 102 has a secondary solution at $`b = 0.76`$. The rate in $`b`$ scales with the fixed $`a/R_\star`$ (+0.008 to +0.026
   yr$`^{-1}`$ for 14.0-17.5), which the TESS data do not determine; the duration change is the more robust quantity. The
   JWST epoch (2022.67) lies mid-baseline and is consistent with a constant near the TESS mean; JWST and TESS differ in band
@@ -157,7 +157,8 @@
   trend cannot be separated from a one-time step or from a systematic effect specific to 2025-2026; within the late epoch
   the change goes the other way at 1.4 $`\sigma`$. Sector 98 carries most of the late weight; without it the slope of c is
   2.8 $`\sigma`$. The local significance (about 4.5 $`\sigma`$) does not include the selection from 271 screened planets,
-  after which about 3.1 $`\sigma`$ remains for independent trials with Gaussian tails. The rate in $`b`$ depends on the
+  after which about 3.1 $`\sigma`$ remains for independent trials with Gaussian tails and about 0.8-1.0 $`\sigma`$ with the heavier
+  tail measured in the screen. The rate in $`b`$ depends on the
   adopted $`a/R_\star`$; the trapezoid duration change (4.1 $`\sigma`$) does not. The light-curve shape does not separate a
   chord change from a change of the crossing speed. The public CHEOPS transits of c (2022) do not discriminate between the
   trend and a constant; the CHEOPS and JWST values of b at a fixed template cross bands and depend on that template. The
