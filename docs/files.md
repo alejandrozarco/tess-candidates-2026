@@ -16,6 +16,8 @@
 | `data/diffimage_<tic>.csv`, `data/diffimage_sources_<tic>.csv` | per-sector difference images and source pixel positions |
 | `data/diffimage_centroids_<tic>.csv` | difference-image centroid offsets per sector or epoch (TIC 324429952, TIC 89247735, TIC 455017950, TIC 311179599) |
 | [`data/harps_public_rvs.csv`](../data/harps_public_rvs.csv) | the two public HARPS epochs of TIC 402710280 |
+| [`data/gaia_dr4_acceleration_402710280.csv`](../data/gaia_dr4_acceleration_402710280.csv) | the Gaia DR4 `nss_acceleration_astro` row of TIC 402710280 (section 1.10) |
+| [`data/gaia_dr4_dr3match_402710280.csv`](../data/gaia_dr4_dr3match_402710280.csv) | the Gaia DR4 `dr3_neighbourhood` row of TIC 402710280 (section 1.10) |
 | `data/triceratops_input_<tic>.csv` | the binned light curve given to TRICERATOPS |
 | `data/sed_<tic>.csv` | photometry, model magnitudes and residuals of the SED fits of TIC 89247735 and TIC 455017950 |
 | `data/fit_free_dilution_<tic>.csv` | posterior percentiles of the joint transit fit with free dilution, and the photoeccentric constraint (TIC 89247735, TIC 455017950, TIC 311179599) |

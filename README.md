@@ -1,6 +1,6 @@
 # TESS transit candidates and other TESS results, 2026
 
-Status: computational results from public data, not peer reviewed. Date of this record: 2026-11-03 (UTC); first version 2026-10-18. Author: A. Zarco.
+Status: computational results from public data, not peer reviewed. Date of this record: 2026-12-02 (UTC); first version 2026-10-18. Author: A. Zarco.
 
 > [!IMPORTANT]
 > **Produced by AI models** under the direction of the repository owner; not peer reviewed, and not checked by a
@@ -20,7 +20,7 @@ version are kept. The full summary paragraphs are in [docs/summary.md](docs/summ
 
 | object | type | key numbers | status / caveat | earlier public records | details |
 |---|---|---|---|---|---|
-| TIC 402710280 | planet candidate | $`P = 36.34005`$ d, about 1680 ppm, $`R_\mathrm{p} \approx 3.7\,R_\oplus`$ | not confirmed; mid-transit times deviate from a linear ephemeris by up to 29 min (four epochs); FPP about $`10^{-3}`$ | R. Vora, Zenodo 2026-10-15; duotransit table samgill844/bruce (GitHub), 2025-10-23 | [section 1](docs/1_TIC402710280.md) |
+| TIC 402710280 | planet candidate | $`P = 36.34005`$ d, about 1680 ppm, $`R_\mathrm{p} \approx 3.7\,R_\oplus`$ | not confirmed; mid-transit times deviate from a linear ephemeris by up to 29 min (four epochs); FPP about $`10^{-3}`$; Gaia DR4 lists an astrometric acceleration (11σ), not explained here and not claimed as a companion ([section 1.10](docs/1_TIC402710280.md#110-gaia-dr4-astrometric-acceleration-added-2026-12-02)) | R. Vora, Zenodo 2026-10-15; duotransit table samgill844/bruce (GitHub), 2025-10-23 | [section 1](docs/1_TIC402710280.md) |
 | TIC 324429952 | planet candidate | $`P = 42.37574`$ d, about 1500 ppm, $`R_\mathrm{p} \approx 3.9\,R_\oplus`$ | not confirmed; FPP about 0.03 (above the validation threshold) | one sector-13 transit marked by a Planet Hunters TESS volunteer, 2019-08-30 | [section 2](docs/2_TIC324429952.md) |
 | TIC 89247735 (SCR J1820-4533) | planet candidate | $`P = 18.323173`$ d, 1.13-1.22 % (dilution corrected), $`R_\mathrm{p} = 8.7 \pm 0.6\,R_\oplus`$ | not confirmed; a brown dwarf below about 30 $`M_\mathrm{J}`$ is not excluded | F. Molina, Zenodo 2026-10-17 | [section 3](docs/3_TIC89247735.md) |
 | TIC 455017950 (HD 134147) | planet candidate | $`P = 40.60566`$ d, about 1310 ppm, $`R_\mathrm{p} = 3.16 \pm 0.12\,R_\oplus`$ | not confirmed; timing variation not established; FPP $`(6 \pm 4) \times 10^{-4}`$ | none listed | [section 4](docs/4_TIC455017950.md) |
